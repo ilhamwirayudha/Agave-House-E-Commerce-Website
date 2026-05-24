@@ -1,0 +1,58 @@
+* {
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+.Login-View {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+.Login-Box {
+    width: 300px;
+    /* lebar kotak */
+    height: 200px;
+    /* tinggi kotak */
+    background-color: #f2f2f2;
+    /* warna latar */
+    border: 2px solid #333;
+    /* garis tepi */
+    padding: 20px;
+    /* jarak luar + center */
+    border-radius: 10px;
+    /* sudut melengkung */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    /* bayangan */
+
+    /* Posisi Card */
+    /* margin-top: 15%; */
+
+    /* Posisi Tulisan */
+    flex-direction: column;
+    text-align: center;
+}
+
+.Form input {
+    display: block;
+    width: 100%;
+    font-size: 20px;
+    margin-bottom: 20px;
+    /* ✅ Jarak antar input */
+}
+
+.Form button {
+    margin-top: 10px;
+    /* ✅ Jarak dari input terakhir */
+}
+
+
+
+.Logo {
+    display: flex;
+    width: 20%;
+    border: 2px solid #333;
+}
